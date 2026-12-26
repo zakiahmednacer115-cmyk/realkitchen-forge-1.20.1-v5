@@ -10,6 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Unzip project
+        run: unzip -o realkitchen*v5*.zip
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
